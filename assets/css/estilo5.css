@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    font-family: "Krona One", sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+ 
+}
+ 
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+ 
+.logo img {
+    width: 50px;
+    margin-bottom: 40px;
+    margin-top: 30px;
+}
+ 
+.navbar nav {
+    display: flex;
+ 
+}
+ 
+.navbar a {
+ 
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+ 
+}
+
+h3 {
+    color: white;
+    text-align: center;
+}
+
+span {
+    color: red;
+    text-align: center;
+}
+
+table {
+    background-color: white;
+    width: 95%;
+    text-align: center;
+    margin-left: 30px;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+button {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    border: 2px solid red;
+    display: block;
+    margin: 0 auto;
+    margin-top: 20px;
+    width: 250px;
+}
+
+button:hover {
+     background-color: transparent;
+     border: 2px solid red;
+}
+
+.botao-editar {
+    margin-left: 990px;
+    width: 40px;
+}
+
+
+h2 {
+    color: white;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: red;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+   .navbar {
+       flex-direction: column;
+       text-align: center;
+       gap: 15px;
+       padding: 20px;
+   }
+   .navbar nav {
+       display: flex;
+       flex-direction: column;
+       gap: 10px;
+   }
+   .navbar a {
+       margin-left: 0;
+       font-size: 16px;
+   }
+   .logo {
+       justify-content: center;
+   }
+   .logo img {
+       width: 40px;
+       margin: 10px 0;
+   }
+   h1 {
+       font-size: 28px;
+       padding: 0 10px;
+   }
+   h2,
+   h3 {
+       padding: 0 10px;
+       text-align: center;
+   }
+   table {
+       width: 95%;
+       margin: 20px auto;
+       display: block;
+       overflow-x: auto;
+       white-space: nowrap;
+       border-collapse: collapse;
+   }
+   th,
+   td {
+       padding: 10px;
+       font-size: 14px;
+   }
+   td img {
+       width: 60px;
+       min-width: 60px;
+   }
+   button,
+   .btn {
+       width: 85%;
+       max-width: 320px;
+       margin: 20px auto;
+       display: block;
+   }
+   .botao-editar,
+   .botoes {
+       display: flex;
+       justify-content: center;
+   }
+   footer {
+       flex-direction: column;
+       text-align: center;
+       gap: 15px;
+   }
+}

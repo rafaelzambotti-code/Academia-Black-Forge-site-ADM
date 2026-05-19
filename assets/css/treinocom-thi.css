@@ -1,0 +1,446 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+:root {
+    --cor-fundo: #0a0a0a;
+    --cor-cartao: #141414;
+    --cor-borda: #1e1e1e;
+    --cor-vermelha: #E8212B;
+    --cor-vermelha-escura: #9b1219;
+    --cor-verde: #22c55e;
+    --texto-principal: #ffffff;
+    --texto-secundario: #a0a0a0;
+    --fonte-titulo: 'Bebas Neue', sans-serif;
+    --fonte-corpo: 'Barlow', sans-serif;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    font-family: var(--fonte-corpo);
+    color: var(--texto-principal);
+    min-height: 100vh;
+        font-family: "Krona One", sans-serif;
+}
+
+
+header {
+    background-color: #111;
+    border-bottom: 3px solid var(--cor-vermelha);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 32px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icone-logo {
+    width: 28px;
+    height: 28px;
+    background: var(--cor-vermelha);
+}
+
+.logo h1 {
+    font-family: var(--fonte-titulo);
+    font-size: 1.6em;
+    letter-spacing: 2px;
+}
+
+.logo h1 span {
+    color: var(--cor-vermelha);
+}
+
+.imagem-logo {
+    width: 40px;
+    height: 40px;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    color: var(--texto-secundario);
+    font-family: var(--fonte-corpo);
+    font-size: 0.75em;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--cor-vermelha);
+}
+
+
+.banner-principal {
+    position: relative;
+    width: 100%;
+    height: 560px;
+    background: #111;
+}
+
+.imagem-banner {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    opacity: 0.75;
+}
+
+.banner-fallback {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #1a0a0a 0%, #2a0a0a 40%, #0a0a0a 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icone-banner-fallback {
+    font-size: 80px;
+    opacity: 0.15;
+}
+
+.banner-principal::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 80px;
+}
+
+
+main {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 24px 20px 60px;
+}
+
+.titulo-pagina {
+    font-family: var(--fonte-titulo);
+    font-size: 1.1em;
+    letter-spacing: 1.5px;
+    color: var(--texto-principal);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+
+.cartao-treino {
+    background-color: var(--cor-cartao);
+    border: 1px solid var(--cor-borda);
+    border-radius: 6px;
+    display: flex;
+    gap: 0;
+    margin-bottom: 20px;
+}
+
+.lista-exercicios {
+    flex: 1;
+    padding: 16px 18px;
+    border-right: 1px solid var(--cor-borda);
+}
+
+.lista-exercicios ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.lista-exercicios li {
+    font-size: 0.75em;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    color: var(--texto-principal);
+}
+
+.nome-exercicio {
+    color: var(--cor-vermelha);
+}
+
+.icone-status {
+    font-size: 0.95em;
+}
+
+
+.dias-semana {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 18px;
+    min-width: 130px;
+    background-color: #0f0f0f;
+}
+
+.conteudo-dias-semana {
+    text-align: center;
+}
+
+.rotulo-treino {
+    font-family: var(--fonte-titulo);
+    font-size: 1.4em;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--texto-principal);
+}
+
+.status-treino {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 0.62em;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: 3px;
+}
+
+.status-fechado {
+    background: var(--cor-verde);
+    color: #fff;
+}
+
+.status-incompleto {
+    background: var(--cor-verde);
+    color: #fff;
+}
+
+.titulo-secao {
+    font-family: var(--fonte-titulo);
+    font-size: 1.3em;
+    letter-spacing: 2px;
+    color: var(--texto-principal);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--cor-borda);
+    text-transform: uppercase;
+}
+
+.secao-evolucao {
+    margin-bottom: 28px;
+}
+
+.botao-evolucao {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    background-color: var(--cor-vermelha);
+    color: #fff;
+    text-align: center;
+    font-family: var(--fonte-corpo);
+    font-size: 0.85em;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    border-radius: 6px;
+    cursor: pointer;
+    
+}
+
+.botao-evolucao:hover {
+    background-color: var(--cor-vermelha-escura);
+    
+}
+
+.secao-montagem {
+    margin-bottom: 32px;
+}
+
+.grade-fichas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.botao-ficha {
+    display: block;
+    padding: 16px;
+    background-color: var(--cor-vermelha);
+    color: #fff;
+    text-align: center;
+    font-family: var(--fonte-corpo);
+    font-size: 0.85em;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    border-radius: 6px;
+}
+
+
+.botao-ficha:hover {
+    background-color: var(--cor-vermelha-escura);
+
+}
+
+
+footer {
+    background-color: var(--cor-vermelha);
+    padding: 18px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer .logo h1 {
+    font-size: 1.3em;
+    color: #fff;
+}
+
+footer .logo h1 span {
+    color: #000;
+}
+
+footer .icone-logo {
+    background: #000;
+}
+
+footer p {
+    font-size: 0.7em;
+    color: rgba(255, 255, 255, 0.7);
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+   header {
+       flex-direction: column;
+       gap: 15px;
+       text-align: center;
+       padding: 18px 20px;
+   }
+   nav {
+       flex-wrap: wrap;
+       justify-content: center;
+       gap: 14px;
+   }
+   nav a {
+       font-size: 0.7em;
+   }
+   .logo h1 {
+       font-size: 1.4em;
+   }
+   .imagem-logo {
+       width: 35px;
+       height: 35px;
+   }
+   .banner-principal {
+       height: 350px;
+   }
+   main {
+       max-width: 100%;
+       padding: 24px 16px 50px;
+   }
+   .titulo-pagina {
+       font-size: 1em;
+       text-align: center;
+   }
+   .cartao-treino {
+       flex-direction: column;
+   }
+   .lista-exercicios {
+       border-right: none;
+       border-bottom: 1px solid var(--cor-borda);
+   }
+   .dias-semana {
+       min-width: 100%;
+       padding: 18px;
+   }
+   .rotulo-treino {
+       font-size: 1.2em;
+   }
+   .titulo-secao {
+       font-size: 1.1em;
+       text-align: center;
+   }
+   .botao-evolucao {
+       font-size: 0.75em;
+       padding: 14px;
+   }
+   .grade-fichas {
+       grid-template-columns: 1fr;
+   }
+   .botao-ficha {
+       font-size: 0.75em;
+       padding: 14px;
+   }
+   footer {
+       flex-direction: column;
+       gap: 12px;
+       text-align: center;
+       padding: 20px;
+   }
+   footer p {
+       font-size: 0.65em;
+   }
+}
+@media (max-width: 480px) {
+   header {
+       padding: 15px;
+   }
+   .logo h1 {
+       font-size: 1.2em;
+   }
+   nav {
+       gap: 10px;
+   }
+   nav a {
+       font-size: 0.65em;
+   }
+   .banner-principal {
+       height: 250px;
+   }
+   .titulo-pagina {
+       font-size: 0.9em;
+   }
+   .lista-exercicios {
+       padding: 14px;
+   }
+   .lista-exercicios li {
+       font-size: 0.68em;
+   }
+   .rotulo-treino {
+       font-size: 1em;
+   }
+   .status-treino {
+       font-size: 0.55em;
+   }
+   .titulo-secao {
+       font-size: 1em;
+   }
+   .botao-evolucao,
+   .botao-ficha {
+       font-size: 0.7em;
+       letter-spacing: 1px;
+   }
+   footer .logo h1 {
+       font-size: 1.1em;
+   }
+   footer p {
+       font-size: 0.6em;
+   }
+}

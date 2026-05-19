@@ -1,0 +1,484 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+:root {
+    --cor-fundo: #0a0a0a;
+    --cor-card: #141414;
+    --cor-borda: #1e1e1e;
+    --cor-vermelho: #E8212B;
+    --cor-vermelho-escuro: #9b1219;
+    --cor-verde: #22c55e;
+    --texto-principal: #ffffff;
+    --texto-secundario: #a0a0a0;
+    --fonte-titulo: 'Bebas Neue', sans-serif;
+    --fonte-corpo: 'Barlow', sans-serif;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    font-family: var(--fonte-corpo);
+    color: var(--texto-principal);
+    min-height: 100vh;
+}
+
+
+header {
+    background-color: #111;
+    border-bottom: 3px solid var(--cor-vermelho);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 32px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icone-logo {
+    width: 28px;
+    height: 28px;
+    background: var(--cor-vermelho);
+   
+}
+
+.logo h1 {
+    font-family: var(--fonte-titulo);
+    font-size: 1.6em;
+    letter-spacing: 2px;
+}
+
+.logo h1 span {
+    color: var(--cor-vermelho);
+}
+
+.imagem-logo {
+    width: 40px;
+    height: 40px;
+  
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    color: var(--texto-secundario);
+    font-family: var(--fonte-corpo);
+    font-size: 0.75em;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--cor-vermelho);
+}
+
+
+main {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 30px 20px 60px;
+}
+
+
+.titulo-pagina {
+    text-align: center;
+    font-family: var(--fonte-titulo);
+    font-size: 1.5em;
+    letter-spacing: 2px;
+    color: var(--texto-principal);
+    margin-bottom: 28px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+
+.cartao-treino {
+    background-color: var(--cor-card);
+    border: 1px solid var(--cor-borda);
+    border-radius: 6px;
+    display: flex;
+    gap: 0;
+    margin-bottom: 28px;
+  
+}
+
+.lista-exercicios {
+    flex: 1;
+    padding: 20px 22px;
+    border-right: 1px solid var(--cor-borda);
+}
+
+.lista-exercicios ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.lista-exercicios li {
+    color: var(--cor-vermelho);
+    font-size: 0.78em;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.2s;
+   
+}
+
+.lista-exercicios li::before {
+    content: '';
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    background: var(--cor-vermelho);
+   
+}
+
+.lista-exercicios li:hover {
+    color: #ff4a52;
+}
+
+.dias-semana {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 22px;
+    min-width: 140px;
+}
+
+.dias-semana h2 {
+    font-family: var(--fonte-titulo);
+    font-size: 2em;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+
+.titulo-secao {
+    font-family: var(--fonte-titulo);
+    font-size: 1.4em;
+    letter-spacing: 2px;
+    color: var(--texto-principal);
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--cor-borda);
+}
+
+
+.secao-progressao {
+    margin-bottom: 28px;
+}
+
+.lista-progressao {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.item-progressao {
+    display: flex;
+    gap: 12px;
+    padding: 12px 16px;
+    background: var(--cor-card);
+    border: 1px solid var(--cor-borda);
+    border-left: 3px solid var(--cor-vermelho);
+    border-radius: 4px;
+}
+
+.item-progressao p {
+    font-size: 0.82em;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--texto-principal);
+    line-height: 1.4;
+}
+
+
+.secao-modificacao {
+    margin-bottom: 32px;
+}
+
+.titulo-secao.vermelho {
+    color: var(--cor-vermelho);
+    border-bottom-color: var(--cor-vermelho-escuro);
+}
+
+.lista-modificacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.item-modificacao {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 16px;
+    background: var(--cor-card);
+    border: 1px solid var(--cor-borda);
+    border-radius: 4px;
+}
+
+.seta-modificacao {
+    color: var(--cor-vermelho);
+    font-size: 1em;
+    font-weight: 700;
+    margin-top: 1px;
+}
+
+.item-modificacao p {
+    font-size: 0.82em;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--texto-principal);
+    line-height: 1.4;
+}
+
+
+.botao-enviar {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    background-color: var(--cor-verde);
+    color: #fff;
+    text-align: center;
+    font-family: var(--fonte-corpo);
+    font-size: 0.85em;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    border-radius: 6px;
+    
+}
+
+
+
+.botao-enviar:active {
+    transform: translateY(0);
+}
+
+
+footer {
+    background-color: var(--cor-vermelho);
+    padding: 18px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer .logo h1 {
+    font-size: 1.3em;
+}
+
+footer .logo h1 span {
+    color: var(--cor-fundo);
+}
+
+footer .icone-logo {
+    background: var(--cor-fundo);
+}
+
+footer p {
+    font-size: 0.7em;
+    color: rgba(255,255,255,0.7);
+    letter-spacing: 0.5px;
+}
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+    main {
+        max-width: 100%;
+        padding: 24px 16px 60px;
+    }
+
+    .dias-semana {
+        min-width: 120px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    header {
+        flex-direction: column;
+        gap: 14px;
+        padding: 14px 16px;
+    }
+
+    nav {
+        width: 100%;
+        display: grid;
+        gap: 10px 0;
+    }
+
+    nav a {
+        font-size: 0.72em;
+    }
+
+    .titulo-pagina {
+        font-size: 1.2em;
+        letter-spacing: 1px;
+        margin-bottom: 20px;
+    }
+
+    .cartao-treino {
+        flex-direction: column;
+    }
+
+    .lista-exercicios {
+        border-right: none;
+        border-bottom: 1px solid var(--cor-borda);
+        padding: 16px 18px;
+    }
+
+    .lista-exercicios ul {
+        gap: 8px;
+    }
+
+    .lista-exercicios li {
+        font-size: 0.80em;
+    }
+
+    .dias-semana {
+        min-width: unset;
+        width: 100%;
+        padding: 14px 18px;
+        justify-content: flex-start;
+        background-color: #1a1a1a;
+    }
+
+    .dias-semana h2 {
+        font-size: 1.8em;
+        text-align: left;
+        white-space: nowrap;
+    }
+
+    .titulo-secao {
+        font-size: 1.2em;
+    }
+
+    .item-progressao p,
+    .item-modificacao p {
+        font-size: 0.80em;
+    }
+
+    .botao-enviar {
+        padding: 18px;
+        font-size: 0.88em;
+        border-radius: 8px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+        padding: 16px 20px;
+    }
+}
+
+
+@media (max-width: 375px) {
+
+    header {
+        padding: 12px 14px;
+    }
+
+    .logo h1 {
+        font-size: 1.3em;
+    }
+
+    nav a {
+        font-size: 0.68em;
+        letter-spacing: 1px;
+    }
+
+    .titulo-pagina {
+        font-size: 1.05em;
+    }
+
+    .lista-exercicios li {
+        font-size: 0.74em;
+        gap: 6px;
+    }
+
+    .dias-semana h2 {
+        font-size: 1.5em;
+    }
+
+    .item-progressao,
+    .item-modificacao {
+        padding: 10px 12px;
+    }
+
+    .item-progressao p,
+    .item-modificacao p {
+        font-size: 0.75em;
+    }
+
+    .botao-enviar {
+        font-size: 0.82em;
+        padding: 16px;
+    }
+}
+
+
+@media (max-width: 320px) {
+
+    main {
+        padding: 16px 12px 50px;
+    }
+
+    .titulo-pagina {
+        font-size: 0.95em;
+        letter-spacing: 0.5px;
+    }
+
+    .lista-exercicios {
+        padding: 14px 12px;
+    }
+
+    .lista-exercicios li {
+        font-size: 0.70em;
+    }
+
+    .dias-semana {
+        padding: 12px 14px;
+    }
+
+    .dias-semana h2 {
+        font-size: 1.3em;
+    }
+
+    .titulo-secao {
+        font-size: 1.05em;
+    }
+
+    footer p {
+        font-size: 0.62em;
+    }
+}
